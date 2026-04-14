@@ -1,0 +1,35 @@
+ABSTRACT
+
+Mental health conditions like stress,
+anxiety, and depression require constant
+monitoring to detect these conditions at early
+stages. The traditional techniques of
+monitoring mental health conditions involve
+self-reporting and periodic clinical
+evaluations. The paper proposes a framework
+for Adaptive Mental Health Monitoring,
+named Generative Emotional Modeling, using
+Facial Expression Recognition (FER) and
+Electroencephalogram (EEG) signals in
+collaboration with Reinforcement-Based
+Agentic Artificial Intelligence. The proposed
+framework aims at recognizing multimodal
+‘emotional states, including facial expressions
+and brain signals, to generate a model of the
+user’s emotions. The generative model is used
+to recognize complex emotional states by
+generating patterns of emotions. The
+reinforcement-based agent analyzes these
+patterns of emotions to optimize the feedback,
+alerts, and intervention.
+This adaptive system facilitates the
+personalization of mental health monitoring
+through learning from the unique behavioral
+and physiological responses of the users. The
+multimodal sensing, generative models, and
+agentic reinforcement learning provide a better
+accuracy and responsiveness for emotional
+state prediction compared to traditional mental
+monitoring systems. Experimental results
+show that the suggested framework
+‘successfully identifies emotional state
